@@ -52,6 +52,20 @@ python3 sync.py
 
 Without a proxy, yt-dlp and curl use their normal network configuration. Requires `curl` for remote channel images.
 
+## Screenshots
+
+Captured from the running app with clearly synthetic sample video artwork. Screenshots demonstrate navigation and layout, not real downloaded channel content.
+
+| Library | Channel |
+| --- | --- |
+| ![Library view, desktop](.github/screenshots/library-desktop.png) | ![Channel view, desktop](.github/screenshots/channel-desktop.png) |
+
+| Playlist | Video player |
+| --- | --- |
+| ![Playlist view, desktop](.github/screenshots/playlist-desktop.png) | ![Video player, desktop](.github/screenshots/watch-desktop.png) |
+
+![Library view, mobile](.github/screenshots/library-mobile.png)
+
 ## Features
 
 - Local library scan; partial downloads and files without YouTube IDs are ignored.
