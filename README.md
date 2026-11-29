@@ -64,7 +64,6 @@ Captured from the running app with clearly synthetic sample video artwork. Scree
 | --- | --- |
 | ![Playlist view, desktop](.github/screenshots/playlist-desktop.png) | ![Video player, desktop](.github/screenshots/watch-desktop.png) |
 
-![Library view, mobile](.github/screenshots/library-mobile.png)
 
 ## Features
 
