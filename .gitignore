@@ -1,0 +1,30 @@
+# Private channel URLs; users create from channels.example.json
+channels.json
+channels.json.tmp
+cookies.txt
+*.cookies
+.netrc
+*.log
+
+# Runtime and downloaded media
+.youtube-mirror/
+__pycache__/
+*.py[cod]
+*.part
+*.temp.*
+*.mkv
+*.mp4
+*.webm
+*.m4v
+*.mov
+*.m4a
+*.mp3
+*.opus
+*.aac
+*.flac
+*.wav
+*.ogg
+.download-archive.txt
+.env
+.env.*
+!.env.example
